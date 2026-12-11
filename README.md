@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=240&section=header&text=CampusNova&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Don%27t%20Just%20Complain.%20Track%20It%20Until%20It%27s%20Resolved.&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="CampusNova Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=240&section=header&text=CampusNova&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Making%20Campus%20Issue%20Reporting%20Smarter%2C%20Simpler%2C%20and%20More%20Organized.&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="CampusNova Banner"/>
 
 **"A better campus doesn't happen by ignoring problems. It happens when every problem gets heard, tracked, and resolved."**
 
@@ -8,6 +8,7 @@
 
 ![Java](https://img.shields.io/badge/Java-Backend-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-Views-007396?style=for-the-badge&logo=java&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-ORM-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Tomcat](https://img.shields.io/badge/Tomcat-Server-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
@@ -19,238 +20,492 @@
 
 ## 🌍 The Problem
 
-Campuses run on small things working properly: a projector, a water supply, a light, a clean corridor.
+A campus is more than classrooms, laboratories, and buildings.
 
-When one of them breaks, students usually know about it, but reporting it and following up is hard.
+It is a place where hundreds of students interact, learn, and grow every day.
 
-Most complaint handling today is:
+But what happens when something goes wrong?
 
-- ❌ Informal (verbal, WhatsApp, word of mouth)
-- ❌ Scattered, with no central place to register issues
-- ❌ Untracked, so nobody knows what is pending
-- ❌ Slow, with delays between students and administration
+- A classroom projector stops working.
+- The water supply becomes irregular.
+- A corridor needs cleaning.
+- An electrical issue affects a laboratory.
 
-**The problem isn't identifying issues. It's managing them until they're resolved.**
+Students may know about these problems, but reporting them and following up is not always easy.
+
+Traditional complaint management often faces challenges such as:
+
+- ❌ Complaints being reported through informal communication.
+- ❌ No centralized place to register campus issues.
+- ❌ Difficulty tracking complaint progress.
+- ❌ Lack of visibility into pending complaints.
+- ❌ Manual management of multiple complaints.
+- ❌ Delays in communication between students and administration.
+
+**The problem isn't just identifying issues. It's managing them properly until they are resolved.**
 
 ---
 
 ## 💡 Our Philosophy
 
-**Traditional Complaint Handling:**
+**Traditional Complaint Management:**
 
-```
-Spot Problem → Tell Someone → Wait → No Tracking → Uncertain Resolution
+```text
+Identify a Problem
+       ↓
+Inform Someone
+       ↓
+Wait for a Response
+       ↓
+No Clear Tracking
+       ↓
+Uncertain Resolution
 ```
 
 **CampusNova:**
 
+```text
+Identify a Problem
+       ↓
+Register a Complaint
+       ↓
+Generate Complaint ID
+       ↓
+Store in Database
+       ↓
+Admin Reviews Complaint
+       ↓
+Update Complaint Status
+       ↓
+Student Tracks Progress
 ```
-Spot Problem → Register Complaint → Get Complaint ID → Admin Reviews
-→ Status Updated → Student Tracks Progress → Resolved
-```
+
+**From informal reporting to structured complaint management.**
 
 ---
 
 ## 🚀 What is CampusNova?
 
-CampusNova is a **web-based Campus Issue Reporting and Tracking System**. Students register complaints and follow their progress. Administrators get a dashboard to review, update, and manage every reported issue in one place.
+CampusNova is a web-based **Campus Issue Reporting and Tracking System** designed to simplify communication between students and campus administration.
 
-Instead of asking *"Who do I tell?"*, students ask *"What's the status of my complaint?"*
+It provides a centralized platform where students can register campus-related complaints, track their progress, and receive a clearer view of complaint status.
 
----
+Administrators get a dedicated dashboard to view complaints, monitor statistics, update complaint statuses, and manage reported issues.
 
-## ✨ Features
+Instead of handling complaints through scattered communication, CampusNova brings the process into one organized system.
 
-### 👨‍🎓 For Students
-- 📝 Register and log in securely
-- 📢 Submit complaints with title, location, and description
-- 🏷️ Choose a category: ⚡ Electrical · 🧹 Cleanliness · 🏫 Classroom · 💧 Water Supply · 📌 Other
-- 🚦 Set priority: 🔵 Low · 🟡 Medium · 🔴 High
-- 🆔 Receive a unique **Complaint ID**
-- 🔎 Track the status of every complaint
+### 🎯 Our Main Goal
 
-### 🛠️ For Administrators
-- 🔐 Dedicated admin login
-- 📊 Dashboard with complaint statistics
-- 📋 View all registered complaints
-- 🔄 Update status: 🟡 Pending → 🔵 In Progress → 🟢 Resolved
-- 🗑️ Delete invalid or duplicate complaints
+To make campus issue management more accessible, transparent, and organized for both students and administrators.
 
 ---
 
-## 🔄 How It Works
+## 👨‍🎓 Student Experience
+
+Students are the primary users who report campus-related issues.
+
+Through CampusNova, students can:
+
+- 📝 Register an account.
+- 🔐 Log in securely.
+- 📢 Submit campus complaints.
+- 🏷️ Select complaint categories.
+- ⚡ Set complaint priority.
+- 🆔 Receive a complaint ID after submission.
+- 🔎 View and track their complaints.
+- 🚪 Log out securely.
+
+### Complaint Categories
+
+| Category | Example |
+| --- | --- |
+| ⚡ Electrical | Faulty switches or lights |
+| 🧹 Cleanliness | Unclean classrooms or corridors |
+| 🏫 Classroom | Classroom maintenance issues |
+| 💧 Water Supply | Water availability problems |
+| 📌 Other | Any other campus-related issue |
+
+### Complaint Priority
+
+- 🔵 Low
+- 🟡 Medium
+- 🔴 High
+
+---
+
+## 🛠️ Administrator Experience
+
+Administrators manage complaints through a dedicated dashboard.
+
+The admin module provides:
+
+- 🔐 Administrator login.
+- 📊 Complaint statistics.
+- 📋 View all registered complaints.
+- 🔄 Update complaint status.
+- 🗑️ Delete complaints.
+- 📈 Monitor complaint progress.
+- 🚪 Admin logout.
+
+### Complaint Status
+
+| Status | Meaning |
+| --- | --- |
+| 🟡 Pending | Complaint is waiting for action |
+| 🔵 In Progress | Complaint is being handled |
+| 🟢 Resolved | Complaint has been resolved |
+
+The dashboard provides a centralized view of complaint activity, helping administrators manage reported issues more efficiently.
+
+---
+
+## 🔄 How CampusNova Works
+
+CampusNova follows a simple workflow connecting students, administrators, and the database.
+
+### 🌐 Overall System Workflow
 
 ```mermaid
-flowchart LR
-    S([👨‍🎓 Student]) -->|Submits complaint| APP[CampusNova]
-    APP -->|Stores with ID| DB[(MySQL)]
-    AD([🛠️ Admin]) -->|Reviews & updates status| APP
-    APP -->|Persists changes| DB
-    DB -->|Latest status| APP
-    APP -->|Tracks progress| S
+flowchart TD
+    A([Start]) --> B[CampusNova Home Page]
+    B --> C{Choose User}
+
+    C -->|Student| D[Student Registration / Login]
+    C -->|Administrator| E[Admin Login]
+
+    D --> F[Student Dashboard]
+    F --> G[Submit Complaint]
+    G --> H[Save Complaint in MySQL]
+    H --> I[Generate Complaint ID]
+    I --> J[Track Complaint]
+
+    E --> K[Admin Dashboard]
+    K --> L[View Complaints]
+    L --> M[Update Status / Delete]
+    M --> N[Update Database]
+
+    N --> O[Student Views Updated Status]
+    J --> P([End])
+    O --> P
+```
+
+### 👨‍🎓 Student Workflow
+
+```mermaid
+flowchart TD
+    A([Student]) --> B[Open CampusNova]
+    B --> C{Registered?}
+    C -->|No| D[Student Registration]
+    D --> E[Student Login]
+    C -->|Yes| E
+    E --> F{Valid Credentials?}
+    F -->|No| E
+    F -->|Yes| G[Student View]
+    G --> H{Choose Action}
+    H -->|Submit Complaint| I[Enter Complaint Details]
+    I --> J[Submit Complaint]
+    J --> K[(MySQL Database)]
+    K --> L[Generate Complaint ID]
+    L --> M[View Submission Details]
+    H -->|Track Complaint| N[View Complaint Status]
+    M --> O[Logout]
+    N --> O
+    O --> P([End])
+```
+
+### 🛠️ Admin Workflow
+
+```mermaid
+flowchart TD
+    A([Administrator]) --> B[Admin Login]
+    B --> C{Valid Credentials?}
+    C -->|No| B
+    C -->|Yes| D[Admin Dashboard]
+    D --> E[View Complaint Statistics]
+    E --> F[View All Complaints]
+    F --> G{Select Operation}
+    G -->|Update Status| H[Change Complaint Status]
+    H --> I[(Update MySQL Database)]
+    G -->|Delete Complaint| J[Delete Selected Complaint]
+    J --> I
+    I --> K[Refresh Complaint Dashboard]
+    K --> F
+    F --> L[Logout]
+    L --> M([End])
 ```
 
 ---
 
 ## 🏗️ System Architecture
 
-CampusNova follows a **layered MVC architecture** built on Spring MVC.
+CampusNova follows a layered Java web application architecture.
+
+The application connects the frontend, Spring MVC request handling, application logic, persistence layer, and MySQL database.
 
 ```mermaid
-flowchart TB
-    A[JSP Views] --> B[Auth Interceptor]
-    B --> C[Controllers]
-    C --> D[Services]
-    D --> E[Repositories]
-    E --> F[JPA / Hibernate]
-    F --> G[(MySQL)]
+flowchart TD
+    A["👨‍🎓 Student / 🛠️ Admin"] --> B["Presentation Layer"]
+    B --> C["JSP + HTML + CSS + JavaScript"]
+    C --> D["Spring MVC Controller Layer"]
+    D --> E["Application Logic"]
+    E --> F["JPA / Hibernate"]
+    F --> G[("MySQL Database")]
+
+    G --> F
+    F --> E
+    E --> D
+    D --> C
 ```
 
-**Core Design Principles**
+### Core Design Principles
 
-- 🔐 **Session-Based Access** — Student and admin areas are protected by an interceptor
-- 📋 **Centralized Management** — All complaints live in one database
-- 🔄 **Status Tracking** — Students view progress, admins update it
-- 🧩 **Modular Design** — Controller, service, repository, and model layers are independent
+**🔐 Session-Based Access**
+Student and administrator areas use session-based authentication to control access.
+
+**📋 Centralized Complaint Management**
+Complaint information is maintained in a common database.
+
+**🔄 Status Tracking**
+Students can check complaint progress, while administrators can update complaint statuses.
+
+**🧩 Modular Application Design**
+The application separates web pages, request handling, configuration, and persistence responsibilities.
+
+**🗄️ Database-Driven Operations**
+Complaint information is stored and retrieved through the application's database layer.
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Technology Stack
 
 | Layer | Technology |
-|---|---|
+| --- | --- |
 | Backend | Java |
 | Web Framework | Spring MVC |
-| Frontend | JSP, HTML5, CSS3, JavaScript |
-| ORM | JPA / Hibernate |
+| Frontend | JSP, HTML5, CSS3 |
+| Client-side Logic | JavaScript |
+| ORM / Persistence | JPA / Hibernate |
 | Database | MySQL |
 | Build Tool | Maven |
-| Server | Apache Tomcat |
+| Application Server | Apache Tomcat |
+| IDE | IntelliJ IDEA |
+| Version Control | Git & GitHub |
 
 ---
 
 ## 📁 Project Structure
 
-```
+CampusNova follows a Maven-based Java web application structure.
+
+The project separates Java source code, application configuration, JSP views, and static frontend resources.
+
+```text
 CampusNova/
 │
-├── src/main/
-│   ├── java/com/campuscare/
-│   │   ├── config/          # Spring MVC & Hibernate configuration
-│   │   ├── controller/      # Student, Admin & Complaint controllers
-│   │   ├── model/           # Student & Complaint entities
-│   │   ├── repository/      # Data access layer
-│   │   ├── service/         # Business logic
-│   │   └── interceptor/     # Session authentication checks
-│   │
-│   ├── resources/           # Application & database properties
-│   │
-│   └── webapp/WEB-INF/views/
-│       ├── home.jsp
-│       ├── student-login.jsp
-│       ├── student-register.jsp
-│       ├── complaint-form.jsp
-│       ├── student-view.jsp
-│       ├── admin-login.jsp
-│       └── admin-dashboard.jsp
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── campuscare/
+│       │           ├── config/          # Application configuration
+│       │           ├── controller/      # Student, Admin & Complaint controllers
+│       │           ├── model/           # Student & Complaint entities
+│       │           ├── repository/      # Data access components
+│       │           ├── service/         # Business logic components
+│       │           └── interceptor/     # Authentication interceptor
+│       │
+│       ├── resources/                   # Application configuration files
+│       │
+│       └── webapp/
+│           └── WEB-INF/
+│               └── views/
+│                   ├── home.jsp
+│                   ├── student-login.jsp
+│                   ├── student-register.jsp
+│                   ├── complaint-form.jsp
+│                   ├── student-view.jsp
+│                   ├── admin-login.jsp
+│                   └── admin-dashboard.jsp
 │
-├── pom.xml                  # Maven dependencies
+├── pom.xml
 ├── .gitignore
 └── README.md
 ```
+
+*Note: This is a logical representation. Replace illustrative component names with the exact filenames from the final source code.*
 
 ---
 
 ## 🗄️ Database
 
+CampusNova uses **MySQL** as its relational database management system.
+
+Development database:
+
 ```sql
 CREATE DATABASE campuscare_db;
 ```
 
-Each complaint stores: **Complaint ID · Title · Category · Location · Priority · Description · Status**
+The database supports student authentication and complaint management.
+
+### Complaint Data
+
+The complaint submission process captures information such as:
+
+- Complaint ID
+- Title
+- Category
+- Location
+- Priority
+- Description
+- Status
+
+This information allows complaints to be stored, retrieved, displayed, and managed through the application.
 
 ---
 
 ## ⚙️ Getting Started
 
-**1. Prerequisites:** Java JDK, IntelliJ IDEA, Apache Tomcat, MySQL Server, Maven, Git
+Want to run CampusNova on your local machine? Follow these steps.
 
-**2. Clone the repository**
+### 1. Prerequisites
+
+Install the following:
+
+- Java JDK
+- IntelliJ IDEA
+- Apache Tomcat
+- MySQL Server
+- MySQL Workbench
+- Maven
+- Git
+
+### 2. Clone the Repository
 
 ```bash
 git clone https://github.com/RohitHallur1303/CampusNova.git
 cd CampusNova
 ```
 
-**3. Open in IntelliJ IDEA** and let Maven download dependencies.
+### 3. Open the Project
 
-**4. Configure the database**: create `campuscare_db`, then set your MySQL username and password in the project's database configuration.
+1. Open IntelliJ IDEA.
+2. Select the cloned CampusNova folder.
+3. Allow Maven to download dependencies.
+4. Wait for project indexing to complete.
 
-**5. Configure Tomcat**: go to *Run → Edit Configurations → Tomcat Server → Local* and add the CampusNova artifact.
+### 4. Configure the Database
 
-**6. Run** the Tomcat server and open:
+Open MySQL Workbench and execute:
 
+```sql
+CREATE DATABASE campuscare_db;
 ```
+
+Configure your MySQL username, password, and connection settings in the project's database configuration.
+
+Make sure the database credentials match your local MySQL setup.
+
+### 5. Configure Tomcat
+
+1. Open Run/Debug Configurations.
+2. Select Apache Tomcat.
+3. Configure the application deployment artifact.
+4. Apply the configuration.
+
+### 6. Run CampusNova
+
+Start the Tomcat server and open the application in your browser.
+
+```text
 http://localhost:8080/
 ```
 
-> Use your actual context path if your Tomcat deployment has one.
+Use the actual application context path if your Tomcat deployment is configured with one.
 
 ---
 
-## 🧪 Testing Checklist
+## 🧪 Testing & Validation
+
+The following functionalities can be checked during manual testing:
 
 | Functionality | Expected Behaviour |
-|---|---|
-| Student Registration | New account is created |
-| Student Login | Student reaches the student view |
-| Complaint Submission | Complaint is saved with a unique ID |
-| Complaint Tracking | Current status is displayed |
-| Admin Login | Admin reaches the dashboard |
-| Status Update | Admin can change complaint status |
-| Complaint Deletion | Selected complaint is removed |
-| Logout | Session is ended |
+| --- | --- |
+| Student Registration | New student account is registered |
+| Student Login | Student can access the student view |
+| Complaint Submission | Complaint is saved in the database |
+| Complaint ID | Unique complaint identifier is displayed |
+| Complaint Tracking | Complaint status is displayed |
+| Admin Login | Administrator accesses dashboard |
+| Status Management | Administrator updates complaint status |
+| Complaint Deletion | Selected complaint is deleted |
+| Logout | User session is ended |
 
 ---
 
 ## 🌱 Future Enhancements
 
-- 📧 Email notifications for status updates
-- 📷 Image attachments with complaints
-- 🔍 Search and filtering
-- 📊 Graphical analytics and reports
-- 📱 Improved mobile responsiveness
-- 🕒 Complaint history and activity log
-- 🔔 Real-time notifications
+CampusNova is designed as a foundation that can be extended with additional features.
+
+Potential future improvements include:
+
+- 📧 Email notifications for complaint updates.
+- 📷 Image attachments with complaint submissions.
+- 🔍 Advanced complaint filtering and searching.
+- 📊 Graphical analytics and reports.
+- 📱 Improved mobile responsiveness.
+- 🕒 Complaint history and activity tracking.
+- 🔔 Real-time status notifications.
 
 ---
 
 ## 🌍 Impact
 
-- 🎯 **Better Communication** — A structured way to report campus problems
-- 📋 **Organized Records** — Every complaint in one system
-- ⏱️ **Easier Tracking** — Students and admins follow progress together
-- 🏫 **Better Campus Management** — A systematic approach to everyday issues
+**🎯 Better Communication**
+Provides students with a structured way to communicate campus-related problems.
+
+**📋 Organized Complaint Records**
+Maintains complaints in a centralized system.
+
+**⏱️ Easier Tracking**
+Helps students and administrators follow complaint progress.
+
+**📊 Improved Administration**
+Provides administrators with a dashboard to monitor and manage complaints.
+
+**🏫 Better Campus Management**
+Supports a more systematic approach to handling everyday campus issues.
 
 ---
 
-## 🌎 Vision
+## 💎 Project Vision
 
 We don't want campus complaints to disappear into conversations, messages, or paperwork.
 
-We want every reported issue to have a **place**, an **identity**, and a **trackable status**.
+We want every reported issue to have a place, an identity, and a trackable status.
+
+CampusNova aims to make campus issue management more transparent, organized, and accessible.
+
+**Because every campus problem deserves attention, and every student deserves to be heard.**
 
 ---
 
 ## 👨‍💻 Developer
 
 **Rohit Hallur**
+
 B.Tech – Artificial Intelligence and Machine Learning
 MIT Vishwaprayag University
 
-[![GitHub](https://img.shields.io/badge/GitHub-RohitHallur1303-181717?style=for-the-badge&logo=github)](https://github.com/RohitHallur1303)
+### 🔗 Project Repository
+
+[🚀 Explore CampusNova on GitHub](https://github.com/RohitHallur1303/CampusNova)
 
 <div align="center">
+
+**CampusNova**
+<br>
+Making Campus Issue Management Smarter and Simpler.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=120&section=footer" width="100%" alt="footer"/>
 
